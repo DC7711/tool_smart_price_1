@@ -1,0 +1,16 @@
+# Framework principale
+reflex==0.4.6
+
+# Gestione Database e Modelli (già inclusa in Reflex, ma utile specificarla)
+sqlmodel
+
+# Utility e chiamate API
+httpx
+datetime
+
+# Server per produzione (necessario per Render/Docker)
+gunicorn
+uvicorn
+
+# Opzionale: se userai PostgreSQL su Render (consigliato)
+psycopg2-binary
